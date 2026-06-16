@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Straight to Curly Hairs — Complete Guide to Curl Transformation</title>
+  <meta name="description" content="A cinematic guide to transforming straight hair into beautiful curls. Learn heatless methods, curling tools, haircare routines, and expert tips for perfect curls." />
+  <meta name="keywords" content="straight to curly hair, curly hair transformation, heatless curls, curling techniques, curl routine, haircare" />
+  <meta property="og:title" content="Straight to Curly Hairs — Transform Your Hair" />
+  <meta property="og:description" content="Discover the art of curl transformation with our premium interactive guide." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>〰️</text></svg>" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-text">Straight to Curly</div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill" id="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- Floating Particles -->
+  <div class="particles-container" id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="container-wide nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="nav-logo-icon">〰</span>
+        Straight to Curly
+      </a>
+      <ul class="nav-links">
+        <li><a href="#transformation" id="nav-transform">Transformation</a></li>
+        <li><a href="#how-to" id="nav-howto">How To</a></li>
+        <li><a href="#routine" id="nav-routine">Routine</a></li>
+        <li><a href="#faq" id="nav-faq">FAQ</a></li>
+        <li><a href="#start" class="btn btn-primary btn-sm" id="nav-cta" style="padding: 0.5rem 1.3rem; font-size: 0.82rem;">Start Journey</a></li>
+      </ul>
+      <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Close navigation menu">✕</button>
+    <a href="#transformation" class="mobile-link">Transformation</a>
+    <a href="#how-to" class="mobile-link">How To</a>
+    <a href="#dont" class="mobile-link">Avoid</a>
+    <a href="#routine" class="mobile-link">Routine</a>
+    <a href="#faq" class="mobile-link">FAQ</a>
+    <a href="#start" class="btn btn-primary mobile-link-cta">Start Journey</a>
+  </div>
+
+  <main>
+    <!-- ======== 1. HERO SECTION ======== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-bg-glow-2"></div>
+
+      <div class="hero-image-container">
+        <div class="hero-image-frame">
+          <img src="images/ezgif-frame-001.jpg" alt="Straight hair starting point" loading="eager" />
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-label">
+          <span class="dot"></span>
+          <span class="label" style="margin: 0; padding: 0;">The Curl Transformation Guide</span>
+        </div>
+
+        <h1 class="heading-xl hero-title">
+          <span class="line">Straight to</span>
+          <span class="line"><em class="italic">Curly</em> Hairs</span>
+        </h1>
+
+        <p class="body-lg hero-subtitle">
+          A complete guide to transforming, enhancing, and caring for curly hair — from first wave to full curl.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#transformation" class="btn btn-primary" id="hero-cta">
+            Start the Curl Journey
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="#how-to" class="btn btn-secondary" id="hero-cta-secondary">
+            Learn Methods
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ======== 2. TRANSFORMATION STORY ======== -->
+    <section class="transformation" id="transformation" style="height: 500vh;">
+      <div class="transformation-sticky">
+        <div class="transformation-canvas-wrapper">
+          <canvas id="transformation-canvas"></canvas>
+          <div class="canvas-vignette"></div>
+
+          <!-- Stage text overlays -->
+          <div class="stage-text-overlay" id="stage-0" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+            <span class="label">Stage 01</span>
+            <h2 class="heading-md" style="color: var(--text-primary);">Straight &amp; Sleek</h2>
+            <p class="body-md" style="color: var(--text-secondary); margin-top: 0.3rem;">The starting point of your journey</p>
+          </div>
+          <div class="stage-text-overlay" id="stage-1" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+            <span class="label">Stage 02</span>
+            <h2 class="heading-md" style="color: var(--text-primary);">Subtle Waves</h2>
+            <p class="body-md" style="color: var(--text-secondary); margin-top: 0.3rem;">First signs of texture and movement</p>
+          </div>
+          <div class="stage-text-overlay" id="stage-2" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+            <span class="label">Stage 03</span>
+            <h2 class="heading-md" style="color: var(--text-primary);">Defined Waves</h2>
+            <p class="body-md" style="color: var(--text-secondary); margin-top: 0.3rem;">Shape and bounce come alive</p>
+          </div>
+          <div class="stage-text-overlay" id="stage-3" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+            <span class="label">Stage 04</span>
+            <h2 class="heading-md" style="color: var(--text-primary);">Loose Curls</h2>
+            <p class="body-md" style="color: var(--text-secondary); margin-top: 0.3rem;">Curls start to take their natural form</p>
+          </div>
+          <div class="stage-text-overlay" id="stage-4" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+            <span class="label">Stage 05</span>
+            <h2 class="heading-md" style="color: var(--text-primary);">Full Curly Texture</h2>
+            <p class="body-md" style="color: var(--text-secondary); margin-top: 0.3rem;">The complete transformation — beautiful, defined curls</p>
+          </div>
+        </div>
+
+        <div class="transformation-progress">
+          <span class="progress-label" id="progress-stage">Straight</span>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <span class="progress-label" id="progress-end" style="text-align: right;">Curly</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 3. HOW TO GET CURLY HAIR ======== -->
+    <section class="how-to section-padding" id="how-to">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Methods &amp; Techniques</span>
+          <h2 class="heading-lg">How to Get <em class="italic" style="font-family: var(--font-display); color: var(--accent-gold-light);">Curly</em> Hair</h2>
+          <p class="body-lg">From heatless overnight methods to professional tools — discover what works best for your hair type.</p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="how-to-tabs reveal" id="how-to-tabs">
+          <button class="how-to-tab active" data-tab="heatless" id="tab-heatless">✦ Heatless Methods</button>
+          <button class="how-to-tab" data-tab="tools" id="tab-tools">🔧 With Tools</button>
+          <button class="how-to-tab" data-tab="routine" id="tab-routine">💧 Hair Routine</button>
+          <button class="how-to-tab" data-tab="tips" id="tab-tips">💡 Natural Tips</button>
+        </div>
+
+        <!-- Panel: Heatless Methods -->
+        <div class="how-to-panel active" id="panel-heatless">
+          <div class="cards-grid stagger-children">
+            <div class="method-card reveal">
+              <div class="method-card-icon">🌙</div>
+              <h3 class="heading-sm">Braids Overnight</h3>
+              <p class="body-md">Braid damp hair before bed for effortless waves by morning. The tighter the braid, the more defined the curl pattern.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🌀</div>
+              <h3 class="heading-sm">Twist Buns</h3>
+              <p class="body-md">Twist sections and pin into buns while damp. Leave for several hours or overnight for bouncy, natural-looking curls.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🧦</div>
+              <h3 class="heading-sm">Curling Socks / Rods</h3>
+              <p class="body-md">Wrap hair around soft rods or socks for heatless ringlets. Perfect for achieving uniform curl patterns without damage.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">〰️</div>
+              <h3 class="heading-sm">Flexi Rods</h3>
+              <p class="body-md">Flexible foam rods create gorgeous spiral curls. Use on damp hair and leave until completely dry for long-lasting definition.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🍍</div>
+              <h3 class="heading-sm">Pineapple Method</h3>
+              <p class="body-md">Gather hair in a loose, high ponytail before sleeping. This preserves existing curls and prevents flattening overnight.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: With Tools -->
+        <div class="how-to-panel" id="panel-tools">
+          <div class="cards-grid stagger-children">
+            <div class="method-card reveal">
+              <div class="method-card-icon">🔥</div>
+              <h3 class="heading-sm">Curling Iron</h3>
+              <p class="body-md">Classic barrel curling iron for defined curls. Alternate curl directions for a natural look. Always use heat protectant.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">💨</div>
+              <h3 class="heading-sm">Diffuser Attachment</h3>
+              <p class="body-md">Attach to your blow dryer to enhance natural waves and curls. Scrunch hair upward while diffusing on low heat for best results.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🔄</div>
+              <h3 class="heading-sm">Round Brush Blowout</h3>
+              <p class="body-md">Use a large round brush while blow drying to create voluminous waves. Wrap sections around the brush and apply heat for body and bounce.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🛡️</div>
+              <h3 class="heading-sm">Heat Protectant Importance</h3>
+              <p class="body-md">Always apply heat protectant spray before using any hot tools. It forms a barrier that prevents moisture loss and structural damage to hair.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Haircare Routine -->
+        <div class="how-to-panel" id="panel-routine">
+          <div class="cards-grid stagger-children">
+            <div class="method-card reveal">
+              <div class="method-card-icon">🧴</div>
+              <h3 class="heading-sm">Sulfate-Free Shampoo</h3>
+              <p class="body-md">Gentle cleansing without stripping natural oils. Sulfate-free formulas preserve curl pattern and maintain moisture balance.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">💧</div>
+              <h3 class="heading-sm">Deep Conditioner</h3>
+              <p class="body-md">Hydrate and nourish with a rich conditioner. Focus on mid-lengths and ends where hair is driest and needs the most moisture.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🌿</div>
+              <h3 class="heading-sm">Leave-In Conditioner</h3>
+              <p class="body-md">Apply to damp hair for continuous hydration throughout the day. Creates a moisture-locking layer that keeps curls soft and defined.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">✨</div>
+              <h3 class="heading-sm">Curl Cream / Mousse</h3>
+              <p class="body-md">Define and shape curls with lightweight styling products. Apply to soaking wet hair and scrunch upward for maximum definition.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🤲</div>
+              <h3 class="heading-sm">Scrunching Technique</h3>
+              <p class="body-md">Squeeze hair upward in gentle scrunching motions. This encourages curl formation and helps products distribute evenly through strands.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🌬️</div>
+              <h3 class="heading-sm">Air Dry or Diffuse</h3>
+              <p class="body-md">Let curls dry naturally for the healthiest option, or use a diffuser on low heat for faster results with less frizz.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel: Natural Tips -->
+        <div class="how-to-panel" id="panel-tips">
+          <div class="cards-grid stagger-children">
+            <div class="method-card reveal">
+              <div class="method-card-icon">🚫</div>
+              <h3 class="heading-sm">Don't Overbrush Dry Hair</h3>
+              <p class="body-md">Brushing dry curls disrupts the curl pattern and causes frizz. Only detangle when hair is wet and saturated with conditioner.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">💦</div>
+              <h3 class="heading-sm">Detangle Only When Wet</h3>
+              <p class="body-md">Use a wide-tooth comb or fingers to gently detangle hair that's soaked with conditioner. Work from ends to roots to minimize breakage.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🧶</div>
+              <h3 class="heading-sm">Microfiber Towel / Cotton Tee</h3>
+              <p class="body-md">Replace regular towels with microfiber or a cotton t-shirt. These reduce friction and frizz while absorbing excess moisture gently.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">🌃</div>
+              <h3 class="heading-sm">Satin Pillowcase</h3>
+              <p class="body-md">Sleep on silk or satin to reduce friction and prevent curl disruption. Your curls will look fresher and more defined the next morning.</p>
+            </div>
+            <div class="method-card reveal">
+              <div class="method-card-icon">💐</div>
+              <h3 class="heading-sm">Refresh with Water + Leave-In</h3>
+              <p class="body-md">Revive day-old curls by misting with water and a lightweight leave-in spray. Scrunch to reactivate curl pattern and product.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 4. WHAT NOT TO DO ======== -->
+    <section class="dont-section section-padding" id="dont">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Curl Mistakes to Avoid</span>
+          <h2 class="heading-lg">What <em style="font-family: var(--font-display); color: var(--accent-rose-light);">Not</em> to Do</h2>
+          <p class="body-lg">Protect your curls by avoiding these common mistakes that damage texture and definition.</p>
+        </div>
+
+        <div class="dont-grid stagger-children">
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Brush Curls Dry</h3>
+              <p class="body-md">Brushing dry curls destroys curl pattern, causes frizz and breakage. Only detangle when wet and conditioned.</p>
+            </div>
+          </div>
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Use Too Much Heat</h3>
+              <p class="body-md">Excessive heat strips moisture and weakens hair structure. Limit hot tool usage and always apply heat protectant.</p>
+            </div>
+          </div>
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Skip Conditioner</h3>
+              <p class="body-md">Curly hair needs extra moisture. Skipping conditioner leaves hair dry, frizzy, and prone to tangling and breakage.</p>
+            </div>
+          </div>
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Use Harsh Shampoo</h3>
+              <p class="body-md">Sulfate-heavy shampoos strip natural oils essential for curl definition. Switch to gentle, sulfate-free alternatives.</p>
+            </div>
+          </div>
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Rub Hair With Towel</h3>
+              <p class="body-md">Rough towel-drying creates friction and frizz. Gently squeeze with a microfiber towel or cotton t-shirt instead.</p>
+            </div>
+          </div>
+          <div class="dont-card reveal">
+            <div class="dont-card-icon">✕</div>
+            <div>
+              <h3 class="heading-sm">Don't Overload With Products</h3>
+              <p class="body-md">Heavy products weigh curls down and cause buildup. Use lightweight formulas and find the right amount for your hair type.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 5. CURL ROUTINE TIMELINE ======== -->
+    <section class="routine-section section-padding" id="routine">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Step by Step</span>
+          <h2 class="heading-lg">The Perfect <em class="italic" style="font-family: var(--font-display); color: var(--accent-gold-light);">Curl</em> Routine</h2>
+          <p class="body-lg">Follow this simple routine for bouncy, defined curls every wash day. Consistency is the key to beautiful curls.</p>
+        </div>
+
+        <div class="routine-timeline stagger-children">
+          <div class="routine-step reveal">
+            <div class="routine-step-number">1</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Wash</h3>
+              <p class="body-md">Cleanse with a sulfate-free shampoo, focusing on the scalp. Massage gently to remove buildup without stripping natural oils.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">2</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Condition</h3>
+              <p class="body-md">Apply generous conditioner from mid-lengths to ends. Use a wide-tooth comb to detangle while conditioner is in. Rinse with cool water.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">3</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Apply Leave-In</h3>
+              <p class="body-md">On soaking wet hair, apply leave-in conditioner evenly. This creates a hydrating base layer that keeps curls moisturized all day.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">4</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Apply Curl Cream</h3>
+              <p class="body-md">Use a curl cream or mousse to define and shape your curls. Rake through with fingers, then use praying hands technique to smooth.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">5</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Scrunch</h3>
+              <p class="body-md">Scrunch hair upward in gentle, squeezing motions. This encourages curl clumping and helps product distribute evenly for maximum definition.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">6</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Dry Gently</h3>
+              <p class="body-md">Air dry for healthiest results, or use a diffuser on low heat. Hover the diffuser — don't press into curls — to maintain volume and shape.</p>
+            </div>
+          </div>
+
+          <div class="routine-step reveal">
+            <div class="routine-step-number">7</div>
+            <div class="routine-step-content">
+              <h3 class="heading-sm">Set &amp; Refresh</h3>
+              <p class="body-md">Once fully dry, scrunch out any crunch (SOTC) to reveal soft, touchable curls. On day two, refresh with a water and leave-in mist.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 6. FAQ SECTION ======== -->
+    <section class="faq-section section-padding" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Common Questions</span>
+          <h2 class="heading-lg">Frequently Asked <em class="italic" style="font-family: var(--font-display); color: var(--accent-gold-light);">Questions</em></h2>
+          <p class="body-lg">Everything you need to know about the straight-to-curly transformation, answered simply.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal" id="faq-1">
+            <button class="faq-question" id="faq-btn-1">
+              Can straight hair become curly permanently?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Naturally straight hair cannot become permanently curly without chemical treatments like perms. However, you can enhance your natural texture and create temporary curls with proper techniques. Hormonal changes, medications, and aging can also alter hair texture over time. Results vary based on hair type, length, and porosity.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" id="faq-2">
+            <button class="faq-question" id="faq-btn-2">
+              How do I make my hair curly without heat?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Several heatless methods work beautifully: braiding damp hair overnight, using flexi rods, twist buns, sock curls, or the pineapple method. Apply curl cream to damp hair before styling, and allow hair to dry completely before releasing for best hold. The key is patience — let the hair set fully for longer-lasting curls.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" id="faq-3">
+            <button class="faq-question" id="faq-btn-3">
+              How can I make curls last longer?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Use lightweight hold products like mousse or gel on wet hair, sleep on a satin pillowcase, use the pineapple method at night, and refresh with water and leave-in spray in the morning. Avoid touching your curls too much throughout the day, and use a light-hold hairspray if needed. Hair type and porosity play a big role in curl longevity.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" id="faq-4">
+            <button class="faq-question" id="faq-btn-4">
+              What is the best routine for curly hair?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                The "Curly Girl Method" is popular: wash with sulfate-free shampoo, condition generously, apply leave-in conditioner and curl cream to soaking wet hair, scrunch, then air dry or diffuse. Consistency is key — stick with your routine for 4–6 weeks to see real improvement. Adjust products based on your hair's porosity and density.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal" id="faq-5">
+            <button class="faq-question" id="faq-btn-5">
+              How do I reduce frizz in curly hair?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Frizz is usually caused by moisture imbalance. To combat it: apply products to soaking wet hair, use a microfiber towel or cotton t-shirt instead of terry cloth, sleep on satin, avoid touching curls while drying, use anti-humectant products in humid weather, and deep condition regularly. Results depend on your hair type, environment, and routine consistency.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 7. FINAL CTA SECTION ======== -->
+    <section class="final-cta" id="start">
+      <div class="final-cta-glow"></div>
+      <div class="container final-cta-content">
+        <div class="section-divider-gold reveal"></div>
+        <h2 class="heading-lg reveal">
+          Your curl journey<br /><em class="italic" style="font-family: var(--font-display); color: var(--accent-gold-light);">starts here.</em>
+        </h2>
+        <p class="body-lg reveal">
+          Every curl is unique. Embrace your texture, experiment with techniques, and enjoy the beautiful transformation ahead.
+        </p>
+        <div class="final-cta-actions reveal">
+          <a href="#routine" class="btn btn-primary" id="cta-routine">
+            Explore Curl Routine
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="#transformation" class="btn btn-secondary" id="cta-transformation">
+            See Transformation Tips
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-text">© 2025 Straight to Curly — A Premium Curl Guide</span>
+      <div class="footer-links">
+        <a href="#hero">Back to Top</a>
+        <a href="#transformation">Transformation</a>
+        <a href="#how-to">Methods</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
